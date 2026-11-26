@@ -179,6 +179,7 @@ See `screenshots/` for evidence of each stage, and `report/` for the full write-
 ├── README.md
 ├── report/
 │   └── Mediroza_Hospital_Pentest_Report.pdf
+│   └── Mediroza_Staff_and_Shareholders.xlsx
 └── screenshots/
     ├── 01-sqli-login-auth-bypass.png
     ├── 02-patient-portal-reports-list.png
